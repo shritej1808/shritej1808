@@ -16,4 +16,6 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: python scripts/chaos.py heal
-      - run: scripts/commit.sh "chaos: controller reconcile"
+      - name: Commit
+        run: |
+          scripts/commit.sh "chaos: controller reconcile"

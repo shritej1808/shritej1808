@@ -22,7 +22,11 @@ jobs:
           TITLE: ${{ github.event.issue.title }}
           LOGIN: ${{ github.event.issue.user.login }}
         run: python scripts/chaos.py play "$TITLE" "$LOGIN" > reply.md
-      - run: scripts/commit.sh "chaos: ${{ github.event.issue.number }}"
+      - name: Commit
+        env:
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          scripts/commit.sh "chaos: move #$NUMBER"
       - name: Reply and close
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
