@@ -3,15 +3,27 @@
  "born": "2026-12-29T09:34:03+00:00",
  "alive": true,
  "deaths": 0,
- "xp": 0,
+ "xp": 1,
  "stats": {
   "caffeine": 70,
-  "happy": 70,
+  "happy": 82,
   "energy": 70,
   "bugs": 10
  },
- "friends": {},
- "counts": {},
+ "friends": {
+  "shritej1808": 1
+ },
+ "counts": {
+  "shritej1808": {
+   "pat": 1
+  }
+ },
  "achievements": {},
- "events": []
+ "events": [
+  {
+   "t": "2026-12-29T09:36:07+00:00",
+   "who": "@shritej1808",
+   "what": "patted Kubie \ud83e\udef3"
+  }
+ ]
 }

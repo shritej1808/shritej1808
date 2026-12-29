@@ -20,13 +20,13 @@ Click a button below, press **Submit new issue**, and Kubie reacts in about 30 s
 
 <p align="center"><b>[☕ feed](https://github.com/shritej1808/shritej1808/issues/new?title=pet%3A+feed&body=Press+%2A%2ASubmit+new+issue%2A%2A+%F0%9F%90%BE+Kubie+will+react+in+~30+seconds+and+reply+here.) &nbsp;·&nbsp; [🧶 play](https://github.com/shritej1808/shritej1808/issues/new?title=pet%3A+play&body=Press+%2A%2ASubmit+new+issue%2A%2A+%F0%9F%90%BE+Kubie+will+react+in+~30+seconds+and+reply+here.) &nbsp;·&nbsp; [🫳 pat](https://github.com/shritej1808/shritej1808/issues/new?title=pet%3A+pat&body=Press+%2A%2ASubmit+new+issue%2A%2A+%F0%9F%90%BE+Kubie+will+react+in+~30+seconds+and+reply+here.) &nbsp;·&nbsp; [🐛 squash a bug](https://github.com/shritej1808/shritej1808/issues/new?title=pet%3A+squash&body=Press+%2A%2ASubmit+new+issue%2A%2A+%F0%9F%90%BE+Kubie+will+react+in+~30+seconds+and+reply+here.) &nbsp;·&nbsp; [😴 nap](https://github.com/shritej1808/shritej1808/issues/new?title=pet%3A+nap&body=Press+%2A%2ASubmit+new+issue%2A%2A+%F0%9F%90%BE+Kubie+will+react+in+~30+seconds+and+reply+here.) &nbsp;·&nbsp; [😱 deploy on Friday](https://github.com/shritej1808/shritej1808/issues/new?title=pet%3A+deploy-friday&body=Press+%2A%2ASubmit+new+issue%2A%2A+%F0%9F%90%BE+Kubie+will+react+in+~30+seconds+and+reply+here.)</b></p>
 
-**💞 Kubie's best friends:** _no friends yet 🥺, be the first_
+**💞 Kubie's best friends:** [@shritej1808](https://github.com/shritej1808) (1)
 
 <details><summary><b>📜 Kubie's diary</b></summary>
 
 | When (UTC) | Who | What |
 | --- | --- | --- |
-| – | – | the egg is quiet… |
+| 29 Dec 09:36 | @shritej1808 | patted Kubie 🫳 |
 
 </details>
 <!--PET:END-->

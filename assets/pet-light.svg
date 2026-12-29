@@ -29,12 +29,12 @@
 <text x="340" y="64" class="h1">Kubie <tspan style="fill:#ff7eb6">·</tspan> <tspan style="font-size:20px;fill:#b69cff">Egg</tspan></text>
 <text x="342" y="92" class="m">is still an egg. Every interaction = XP. Help it hatch!</text>
 <text x="342" y="138" class="lab">☕ caffeine</text><rect x="460" y="126" width="300" height="14" rx="7" fill="#ecdff5"/><rect x="460" y="126" width="210" height="14" rx="7" fill="#ffab7a" class="fill"/><text x="770" y="138" class="val">70%</text>
-<text x="342" y="172" class="lab">💖 happiness</text><rect x="460" y="160" width="300" height="14" rx="7" fill="#ecdff5"/><rect x="460" y="160" width="210" height="14" rx="7" fill="#ff7eb6" class="fill"/><text x="770" y="172" class="val">70%</text>
+<text x="342" y="172" class="lab">💖 happiness</text><rect x="460" y="160" width="300" height="14" rx="7" fill="#ecdff5"/><rect x="460" y="160" width="246" height="14" rx="7" fill="#ff7eb6" class="fill"/><text x="770" y="172" class="val">82%</text>
 <text x="342" y="206" class="lab">⚡ energy</text><rect x="460" y="194" width="300" height="14" rx="7" fill="#ecdff5"/><rect x="460" y="194" width="210" height="14" rx="7" fill="#ffd36e" class="fill"/><text x="770" y="206" class="val">70%</text>
 <text x="342" y="240" class="lab">🐛 tech debt</text><rect x="460" y="228" width="300" height="14" rx="7" fill="#ecdff5"/><rect x="460" y="228" width="30" height="14" rx="7" fill="#5fd4a8" class="fill"/><text x="770" y="240" class="val">10%</text>
-<text x="342" y="284" class="m"><tspan style="font-weight:700;fill:#3b2f4a">age</tspan> 0d · <tspan style="font-weight:700;fill:#3b2f4a">lives used</tspan> 0 · <tspan style="font-weight:700;fill:#3b2f4a">achievements</tspan> 0 · 0/8 XP to next stage</text>
+<text x="342" y="284" class="m"><tspan style="font-weight:700;fill:#3b2f4a">age</tspan> 0d · <tspan style="font-weight:700;fill:#3b2f4a">lives used</tspan> 0 · <tspan style="font-weight:700;fill:#3b2f4a">achievements</tspan> 0 · 1/8 XP to next stage</text>
 <rect x="342" y="304" width="500" height="56" rx="14" fill="#ffffff" stroke="#ecdff5" stroke-width="2"/>
 <text x="360" y="328" class="m" style="font-size:12px">LATEST</text>
-<text x="360" y="348" style="font-size:14.5px">nobody has said hi yet. be the first 🥺</text>
-<text x="856" y="386" text-anchor="end" class="mono" style="font-size:10.5px;fill:#8a7a9b">stats decay every 3h · rendered 29 Dec 09:35 UTC</text>
+<text x="360" y="348" style="font-size:14.5px">@shritej1808 patted Kubie 🫳</text>
+<text x="856" y="386" text-anchor="end" class="mono" style="font-size:10.5px;fill:#8a7a9b">stats decay every 3h · rendered 29 Dec 09:36 UTC</text>
 </svg>
