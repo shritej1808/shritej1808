@@ -1,21 +1,17 @@
-"""Regenerate everything: stats first (other cards read data/stats.json), then the fun stuff, then README sections."""
+"""Regenerate every generated asset: hero, stats, status board, project cards and the chaos cluster."""
 
-import daily
-import fun_hero
-import horoscope
-import pet
+import chaos
+import hero
 import projects
 import stats
 import status
 
 if __name__ == "__main__":
+    hero.main()
+    projects.main()
     stats.main()
     status.main()
-    projects.main()
-    fun_hero.main()
-    horoscope.main()
-    if not pet.STATE.exists():
-        pet.save(pet.fresh())
-    pet.render()
-    daily.main()
-    print("profile regenerated")
+    if not chaos.STATE.exists():
+        chaos.save(chaos.fresh())
+    chaos.render()
+    print("profile assets regenerated")
