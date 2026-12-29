@@ -1,0 +1,19 @@
+name: Self-healing controller
+on:
+  schedule:
+    - cron: "17 */2 * * *"    # every 2 hours: restart up to 3 broken things
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+jobs:
+  heal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/chaos.py heal
+      - run: scripts/commit.sh "chaos: controller reconcile"

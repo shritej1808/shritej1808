@@ -1,0 +1,148 @@
+[
+ {
+  "repo": "cloud-cost-guardrail",
+  "name": "Cloud Cost Guardrail",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:48:17Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "dr-drill-simulator",
+  "name": "DR Drill Simulator",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:49:36Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "invoice-reader",
+  "name": "GST Invoice Reader",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:48:16Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "dpdp-auditor",
+  "name": "DPDP Auditor",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:48:31Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "invoice-chaser",
+  "name": "Invoice Chaser",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:48:14Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "bank-microservices-platform",
+  "name": "Bank Microservices",
+  "lang": "Java",
+  "bars": [
+   "failure",
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:50:32Z",
+  "rate": 75.0
+ },
+ {
+  "repo": "cicd-health-monitor",
+  "name": "CI/CD Health Monitor",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:48:21Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "url-shortener",
+  "name": "Snip URL Shortener",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:49:03Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "realtime-chat",
+  "name": "Realtime Chat",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:48:39Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "ai-notes-rag",
+  "name": "AI Notes Search",
+  "lang": "Python",
+  "bars": [
+   "success",
+   "success",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T08:47:45Z",
+  "rate": 100.0
+ },
+ {
+  "repo": "expense-tracker",
+  "name": "Expense Tracker",
+  "lang": "Java",
+  "bars": [
+   "success",
+   "success",
+   "success",
+   "failure",
+   "success"
+  ],
+  "last": "success",
+  "when": "2026-12-29T06:40:32Z",
+  "rate": 80.0
+ }
+]

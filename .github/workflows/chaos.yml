@@ -1,0 +1,32 @@
+name: Chaos move
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+jobs:
+  play:
+    if: startsWith(github.event.issue.title, 'chaos:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Apply move
+        # Issue title and login are passed as env vars (never interpolated into the script) and validated by a strict regex.
+        env:
+          TITLE: ${{ github.event.issue.title }}
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: python scripts/chaos.py play "$TITLE" "$LOGIN" > reply.md
+      - run: scripts/commit.sh "chaos: ${{ github.event.issue.number }}"
+      - name: Reply and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file reply.md
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"

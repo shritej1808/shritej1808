@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="232" viewBox="0 0 430 232" role="img" aria-label="Realtime Chat: STOMP over WebSocket, JWT on CONNECT, presence and Redis fan-out.">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#10232b} .t{font:700 21px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;letter-spacing:-.3px} .d{font-size:13.5px;fill:#5f7883}
+.tiny{font-size:11.5px;fill:#5f7883;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace} .chip{font:600 11.5px ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}
+.cur{animation:b 1s steps(1) infinite} .blink{animation:b 1.2s ease-in-out infinite} @keyframes b{50%{opacity:0}}
+.grow{animation:g .9s cubic-bezier(.2,.8,.2,1) backwards;transform-box:fill-box;transform-origin:left bottom} @keyframes g{from{transform:scale(.05)}}
+.draw{stroke-dasharray:400;animation:d 2.2s ease-out backwards} @keyframes d{from{stroke-dashoffset:400}}
+.flow{stroke-dasharray:4 4;animation:f 1s linear infinite} @keyframes f{to{stroke-dashoffset:-8}}
+.typing circle{animation:b 1.2s infinite} .typing circle:nth-child(2){animation-delay:.2s} .typing circle:nth-child(3){animation-delay:.4s}
+.drift{animation:dr 9s ease-in-out infinite alternate} .drift2{animation:dr 11s ease-in-out infinite alternate-reverse} @keyframes dr{to{transform:translate(30px,18px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<clipPath id="clip"><rect width="428" height="230" x="1" y="1" rx="12"/></clipPath>
+<rect x="1" y="1" width="428" height="230" rx="12" fill="#f1f8fb" stroke="#d8e6ec"/>
+<g clip-path="url(#clip)"><circle cx="390" cy="20" r="90" fill="#0891b2" opacity=".12"/><circle cx="30" cy="232" r="70" fill="#7c3aed" opacity=".08"/></g>
+<text x="24" y="40" class="t" style="fill:#10232b">Realtime Chat</text><text x="24" y="94" class="d">STOMP over WebSocket, JWT on</text><text x="24" y="114" class="d">CONNECT, presence and Redis</text><text x="24" y="134" class="d">fan-out.</text><rect x="300" y="74" width="96" height="28" rx="14" fill="#d8e6ec"/><text x="312" y="92" class="tiny" style="fill:#10232b">anyone up?</text><rect x="322" y="112" width="92" height="28" rx="14" fill="#0891b2"/><text x="334" y="130" class="tiny" style="fill:#fff">deploying 🚀</text><g class="typing"><circle cx="312" cy="162" r="3.5" fill="#5f7883"/><circle cx="324" cy="162" r="3.5" fill="#5f7883"/><circle cx="336" cy="162" r="3.5" fill="#5f7883"/></g><rect x="24" y="184" width="80" height="22" rx="11" fill="#0891b2" fill-opacity=".14" stroke="#0891b2" stroke-opacity=".45"/><text x="64" y="199" text-anchor="middle" class="chip" style="fill:#0891b2">WebSocket</text><rect x="112.1" y="184" width="39" height="22" rx="11" fill="#0891b2" fill-opacity=".14" stroke="#0891b2" stroke-opacity=".45"/><text x="131" y="199" text-anchor="middle" class="chip" style="fill:#0891b2">JWT</text><rect x="158.8" y="184" width="52" height="22" rx="11" fill="#0891b2" fill-opacity=".14" stroke="#0891b2" stroke-opacity=".45"/><text x="185" y="199" text-anchor="middle" class="chip" style="fill:#0891b2">Redis</text>
+<text x="412" y="199" text-anchor="end" class="tiny" style="fill:#0891b2">view repo →</text>
+</svg>

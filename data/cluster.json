@@ -1,0 +1,76 @@
+{
+ "nodes": {
+  "node-a": true,
+  "node-b": true,
+  "node-c": true
+ },
+ "pods": [
+  {
+   "id": "gateway-1",
+   "app": "gateway",
+   "node": "node-a",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "gateway-2",
+   "app": "gateway",
+   "node": "node-b",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "api-1",
+   "app": "api",
+   "node": "node-c",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "api-2",
+   "app": "api",
+   "node": "node-a",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "api-3",
+   "app": "api",
+   "node": "node-b",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "worker-1",
+   "app": "worker",
+   "node": "node-c",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "worker-2",
+   "app": "worker",
+   "node": "node-a",
+   "status": "Running",
+   "restarts": 0
+  },
+  {
+   "id": "redis-1",
+   "app": "redis",
+   "node": "node-b",
+   "status": "Running",
+   "restarts": 0
+  }
+ ],
+ "events": [],
+ "breakers": {},
+ "healers": {},
+ "totals": {
+  "kills": 0,
+  "drains": 0,
+  "heals": 0,
+  "auto": 0
+ },
+ "since": "2026-12-29T09:07:43+00:00",
+ "worst": 100
+}
