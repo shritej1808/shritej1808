@@ -38,19 +38,19 @@ This README is a **live cluster** and you're invited to break it. Kill a pod or 
 <!--CHAOS:START-->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cluster-dark.svg">
-  <img alt="Live chaos cluster: 100% available" src="assets/cluster-light.svg" width="100%">
+  <img alt="Live chaos cluster: 88% available" src="assets/cluster-light.svg" width="100%">
 </picture>
 
 | Your move | Click one, then press **Submit new issue** |
 | --- | --- |
-| 💥 **Kill a pod** | [`gateway-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+gateway-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`gateway-2`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+gateway-2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`api-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+api-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`api-2`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+api-2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`api-3`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+api-3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`worker-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+worker-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`worker-2`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+worker-2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`redis-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+redis-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) |
+| 💥 **Kill a pod** | [`gateway-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+gateway-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`gateway-2`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+gateway-2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`api-2`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+api-2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`api-3`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+api-3&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`worker-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+worker-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`worker-2`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+worker-2&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`redis-1`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+kill+redis-1&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) |
 | 🔌 **Drain a node** | [`node-a`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+drain+node-a&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`node-b`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+drain+node-b&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) · [`node-c`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+drain+node-c&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) |
 | 🩹 **Be the on-call SRE** | [`heal the cluster`](https://github.com/shritej1808/shritej1808/issues/new?title=chaos%3A+heal&body=Just+press+%2A%2ASubmit+new+issue%2A%2A.+A+GitHub+Action+plays+your+move%2C+updates+the+board+and+closes+this+issue+within+~30+seconds.) |
 
 <table><tr><td valign="top" width="50%">
 
 **😈 Top chaos engineers**<br>
-_nobody yet_
+1. [@shritej1808](https://github.com/shritej1808) · 1
 
 </td><td valign="top" width="50%">
 
@@ -63,7 +63,7 @@ _nobody yet_
 
 | When (UTC) | Who | What |
 | --- | --- | --- |
-| – | – | no events yet |
+| 29 Dec 09:15 | @shritej1808 | killed api-1 |
 
 </details>
 <!--CHAOS:END-->
