@@ -21,4 +21,6 @@ jobs:
       - name: Generate SVGs
         env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: python scripts/build.py
-      - run: scripts/commit.sh "chore(profile): daily refresh"
+      - name: Commit
+        run: |
+          scripts/commit.sh "chore(profile): daily refresh"
