@@ -1,7 +1,7 @@
-name: Self-healing controller
+name: Kubie (time passes)
 on:
   schedule:
-    - cron: "17 */2 * * *"    # every 2 hours: restart up to 3 broken things
+    - cron: "41 */3 * * *"    # every 3h Kubie gets hungrier, sleepier and buggier
   workflow_dispatch:
 permissions:
   contents: write
@@ -9,13 +9,13 @@ concurrency:
   group: profile-writes
   cancel-in-progress: false
 jobs:
-  heal:
+  decay:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: python scripts/chaos.py heal
+      - run: python scripts/pet.py decay
       - name: Commit
         run: |
-          scripts/commit.sh "chaos: controller reconcile"
+          scripts/commit.sh "pet: time passes"

@@ -1,0 +1,17 @@
+{
+ "name": "Kubie",
+ "born": "2026-12-29T09:34:03+00:00",
+ "alive": true,
+ "deaths": 0,
+ "xp": 0,
+ "stats": {
+  "caffeine": 70,
+  "happy": 70,
+  "energy": 70,
+  "bugs": 10
+ },
+ "friends": {},
+ "counts": {},
+ "achievements": {},
+ "events": []
+}

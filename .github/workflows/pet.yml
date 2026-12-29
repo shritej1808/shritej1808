@@ -1,4 +1,4 @@
-name: Chaos move
+name: Kubie (pet interaction)
 on:
   issues:
     types: [opened]
@@ -10,23 +10,23 @@ concurrency:
   cancel-in-progress: false
 jobs:
   play:
-    if: startsWith(github.event.issue.title, 'chaos:')
+    if: startsWith(github.event.issue.title, 'pet:')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Apply move
-        # Issue title and login are passed as env vars (never interpolated into the script) and validated by a strict regex.
+      - name: Kubie reacts
+        # title and login are passed as env vars (never interpolated into the script) and validated by a strict regex
         env:
           TITLE: ${{ github.event.issue.title }}
           LOGIN: ${{ github.event.issue.user.login }}
-        run: python scripts/chaos.py play "$TITLE" "$LOGIN" > reply.md
+        run: python scripts/pet.py play "$TITLE" "$LOGIN" > reply.md
       - name: Commit
         env:
           NUMBER: ${{ github.event.issue.number }}
         run: |
-          scripts/commit.sh "chaos: move #$NUMBER"
+          scripts/commit.sh "pet: interaction #$NUMBER"
       - name: Reply and close
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
